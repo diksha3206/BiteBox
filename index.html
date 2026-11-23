@@ -1,22 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <script src="https://kit.fontawesome.com/35e6a00c55.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/style.css">
+    <title>bitebox</title>
 </head>
+
 <body>
     <header>
         <nav>
-            <h2> BITE <span style="color: red;">Box</span></h2>
+            <img src="images/biteboxlogo.jpeg" alt="Bitebox">
             <ul>
-                <li><a href="home.html">HOME</a></li>
+                <li><a href="index.html">HOME</a></li>
                 <li><a href="menu.html">MENU</a></li>
-                <li><a href="bite.html">BITE DEALS</a></li>
-                <li><a href="cart.html">CART</a></li>
-                <li><a href="login.html">LOGIN</a></li>
+                <li><a href="deals.html">BITE DEALS</a></li>
+                <li><a href="cart.html">Cart <i class="fa-solid fa-cart-arrow-down"></i></a></li>
+                <li class="login-nav"><a href="login.html">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a></li>
             </ul>
         </nav>
     </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>delicious food delivered fast</h1>
+            <p>orders favourite meals anytime, anywhere</p>
+            <button class="login-btn">Order now</button>
+        </div>
+    </section>
+
+    <section class="video-section">
+        <div class="video-text">
+            <h2>our food story</h2>
+            <p>Experience the taste of delicious meals crafted with love. from burgers to pizzas, we deliver happiness
+                at
+                your doorstep
+            </p>
+        </div>
+        <div class="video-box">
+            <video autoplay muted loop playsinline>
+                <source src="media/video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>who we are </h2>
+        <p>we are passionate food lovers dedicated to bringing you the best dinin experience. our mission is to serve
+            fresh,high quality meals made with love and delivered with care.from quick bites to full meals,we ensure our
+            food brings satisfaction and joy.
+        </p>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>bite<span style="color: red;">box</span></h2>
+                <p>delicious food delivered to your doorstep. fresh,fast and tasty!</p>
+            </div>
+            <div class="footer-box">
+                <h3>quick links</h3>
+                <ol>
+                    <li><a href="index.html">home</a></li>
+                    <li><a href="menu.html">menu</a></li>
+                    <li><a href="deals.html">deals</a></li>
+                    <li><a href="cart.html">cart</a></li>
+                </ol>
+            </div>
+            <div class="footer-box">
+                <h3>contact</h3>
+                <p>email: support@bitebox.com</p>
+                <p>phone: +91 7796889081</p>
+            </div>
+            <div class="footer-box">
+                <h3>follow us</h3>
+                <div class="socialmedia">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
+
 </html>
