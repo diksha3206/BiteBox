@@ -15,12 +15,13 @@ body {
 }
 
 img,
+
 video {
     display: block;
     max-width: 100%;
 }
 
-button,
+button,Ś
 input {
     font: inherit;
 }
